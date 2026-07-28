@@ -1,1 +1,1 @@
-# game-to-pass-the-time
+# game
